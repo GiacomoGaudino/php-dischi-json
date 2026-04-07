@@ -23,24 +23,24 @@ $dischi = json_decode($disc_list, true);
         </header>
         <div class="d-flex justify-content-center gap-4 flex-wrap">
 
-            <?php 
-                foreach($dischi as $disco) {
-                
-                ?>
-            <div class="card " style="width: 25rem;">
-                <img class="card-img-top" src="<?php echo $disco['cover'] ?>" alt="Card image cap" />
-                <div class="card-body">
-                    <h4 class="card-title"><?php echo $disco['titolo'] ?></h4>
-                    <p class="card-text"><?php echo $disco['artista'] ?></p>
-                </div>
-                <ul class="list-group list-group-flush">
-                    <li class="list-group-item"><?php echo $disco['anno'] ?></li>
-                    <li class="list-group-item"><?php echo $disco['genere'] ?></li>
-                </ul>
-            </div>
             <?php
-                }
-                ?>
+            foreach ($dischi as $disco) {
+
+            ?>
+                <div class="card " style="width: 25rem;">
+                    <img class="card-img-top" src="<?php echo $disco['cover'] ?>" alt="Card image cap" />
+                    <div class="card-body">
+                        <h4 class="card-title"><?php echo $disco['titolo'] ?></h4>
+                        <p class="card-text"><?php echo $disco['artista'] ?></p>
+                    </div>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item"><?php echo $disco['anno'] ?></li>
+                        <li class="list-group-item"><?php echo $disco['genere'] ?></li>
+                    </ul>
+                </div>
+            <?php
+            }
+            ?>
         </div>
 
         <div class="container py-5">
